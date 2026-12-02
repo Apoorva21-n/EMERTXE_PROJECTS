@@ -1,0 +1,87 @@
+# Address Book Management System Using C
+
+## Project Overview
+
+The Address Book Management System is a menu-driven application developed using
+C programming to efficiently store, manage and retrieve contact information. 
+The application allows users to add, search, edit, delete, sort and display contacts. 
+It uses CSV file handling to ensure persistent storage of contact information even after
+the application is terminated.
+
+## Features
+
+- Create new contacts with name, phone number and email address.
+- Search existing contacts.
+- Edit and update contact information.
+- Delete unwanted contacts.
+- Display and sort stored contacts.
+- Validate user inputs.
+- Prevent duplicate contact entries.
+- Save and retrieve contact information using CSV files.
+- Menu-driven user interface.
+
+## Technologies Used
+
+- Advanced C Programming
+- Structures and Arrays
+- Pointers
+- String Manipulation
+- File Handling
+- Searching and Sorting
+- Data Structures and Algorithms
+- CSV File Processing
+- Modular Programming
+
+## Working Principle
+
+1. Load existing contacts from the CSV file.
+2. Display the menu with available operations.
+3. Accept the user's choice and perform the corresponding operation.
+4. Validate contact information and check for duplicate entries.
+5. Update contact records based on user requirements.
+6. Save the updated contact information to the CSV file.
+
+## Compilation
+
+```bash
+gcc *.c -o addressbook
+```
+
+## Execution
+
+```bash
+./addressbook
+```
+
+## Sample Menu
+
+```text
+===== Address Book Menu =====
+
+1. Create Contact
+2. Search Contact
+3. Edit Contact
+4. Delete Contact
+5. List All Contacts
+6. Save and Exit
+
+Enter your choice:
+```
+
+## Key Challenges and Learnings
+
+- Implementing input validation and duplicate checking.
+- Maintaining persistent contact storage using CSV files.
+- Managing contact records using structures and pointers.
+- Improved knowledge of searching, sorting, debugging and modular programming.
+
+## Applications
+
+- Personal contact management
+- Employee contact management
+- Customer information management
+- Digital address book systems
+
+## Conclusion
+
+This project demonstrates the practical implementation of contact management using C programming. It strengthened my understanding of structures, pointers, string manipulation, file handling and data management while improving my problem-solving and debugging skills.
