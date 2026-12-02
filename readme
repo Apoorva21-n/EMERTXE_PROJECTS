@@ -1,0 +1,91 @@
+# MP3 Tag Reader and Editor Using C
+
+## Project Overview
+
+The MP3 Tag Reader and Editor is a command-line application developed using C programming 
+to read and modify metadata stored in MP3 audio files.
+The application uses ID3 tag parsing to extract and update information without affecting the 
+original audio content.
+
+## Features
+
+- Display MP3 file metadata.
+- Edit song title, artist, album, year and genre.
+- Identify and process ID3 tag frames.
+- Read and modify binary files.
+- Command-line argument processing.
+- Input validation and error handling.
+- Preserve original audio data during metadata modification.
+
+## Technologies Used
+
+- Advanced C Programming
+- File Handling
+- Binary File Processing
+- Structures and Pointers
+- String Manipulation
+- Bitwise Operations
+- Command-Line Arguments
+- ID3 Tag Parsing
+
+## Working Principle
+
+### Reading Metadata
+
+1. Open the MP3 file in binary mode.
+2. Validate the ID3 tag header.
+3. Identify metadata frames and their sizes.
+4. Extract the information stored in each frame.
+5. Display the metadata to the user.
+
+### Editing Metadata
+
+1. Accept the metadata field and new value from the user.
+2. Identify the corresponding ID3 frame.
+3. Update the frame size and metadata content as required.
+4. Preserve the remaining metadata and audio content.
+5. Save the modified MP3 file.
+
+## Compilation
+
+```bash
+gcc *.c -o mp3tag
+```
+
+## Execution
+
+### View Metadata
+
+```bash
+./mp3tag -v song.mp3
+```
+
+### Edit Song Title
+
+```bash
+./mp3tag -e -t "New Title" song.mp3
+```
+
+### Edit Artist Name
+
+```bash
+./mp3tag -e -a "New Artist" song.mp3
+```
+
+## Key Challenges and Learnings
+
+- Understanding ID3 tag structure and frame identification.
+- Handling binary data and frame size conversions.
+- Modifying metadata without corrupting audio content.
+- Improved knowledge of file handling, pointers and debugging.
+
+## Applications
+
+- Music library management
+- Audio metadata editing
+- Digital media organization
+- Audio file information extraction
+
+## Conclusion
+
+This project demonstrates the practical implementation of binary file processing and metadata manipulation using C programming. It strengthened my understanding of low-level data processing, file handling and modular programming.
